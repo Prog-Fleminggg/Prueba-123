@@ -1,0 +1,31 @@
+body {
+    background: linear-gradient(rgb(57, 27, 223), white, rgb(221, 15, 8));
+    background-attachment:fixed ; 
+    font-family: 'Verdana'; 
+    color: #333333; 
+}
+
+.titulo-principal {
+    color: #000000; 
+    font-family: 'Georgia';
+    font-size: 50px;
+}
+
+.seccion-titulo {
+    color: #042752; 
+    font-family: 'Georgia';
+    text-decoration: underline;
+}
+
+
+.texto-informativo {
+    font-size: 18px;
+    background-color: rgba(255, 255, 255, 0.5); 
+    padding: 15px;
+}
+
+.caja-plato {
+    color: #1a1a1a;
+    font-family: 'Trebuchet MS', sans-serif;
+    margin-bottom: 20px;
+}
